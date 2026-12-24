@@ -24,8 +24,6 @@ bash package.sh /path/to/original/DiskLift-0.7.2
 
 The gate fails if the original legacy-resume fixture is absent, and includes destination-preset and Finder-tag regression tests. New signed artifacts are written once, without overwriting prior release assets, under `build/release-110/`.
 
-The historical helper `publish-update.sh` is not compatible with this protected output layout. It must not be run for this release: it expects older asset paths and performs broad tag/push operations. Publication remains a separate, explicitly reviewed step.
-
 Developer: Shubham Yadav (@dev-shubhamyadav) · disklift.app@gmail.com
 
 Copyright © 2026 Shubham Yadav. All rights reserved.
