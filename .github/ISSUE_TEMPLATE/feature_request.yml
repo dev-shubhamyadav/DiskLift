@@ -1,0 +1,12 @@
+name: Feature Request
+description: Suggest an enhancement or new workflow for DiskLift
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature Idea
+      description: What would you like DiskLift to do, and how would it help your workflow?
+    validations:
+      required: true

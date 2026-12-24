@@ -1,5 +1,13 @@
 # DiskLift 1.0.0
 
+![macOS 14+](https://shields.io)
+![Apple Silicon](https://shields.io)
+![Release](https://shields.io)
+![Zero Telemetry](https://shields.io)
+
+**Official Website:** [https://dev-shubhamyadav.github.io/DiskLift/](https://dev-shubhamyadav.github.io/DiskLift/) · **Releases:** [https://github.com/dev-shubhamyadav/DiskLift/releases](https://github.com/dev-shubhamyadav/DiskLift/releases)
+
+
 **Build 105** · **macOS 14+** · **Apple Silicon arm64** · **Opt-in GitHub checks** · **SHA-256 + Ed25519 verified updates**
 
 DiskLift is a native macOS utility that helps you inspect, extract and verify archives and disk images, and reclaim storage from supported sources only after explicit review. Its SwiftUI workspace keeps real progress and recovery state visible. Built for Apple Silicon.

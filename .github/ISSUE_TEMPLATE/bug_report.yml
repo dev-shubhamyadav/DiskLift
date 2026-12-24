@@ -1,0 +1,21 @@
+name: Bug Report
+description: Report an issue or unexpected behavior in DiskLift
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug! In DiskLift, you can click **Help -> Copy Redacted Support Diagnostic** to paste safe system info below.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and the exact file format (.dmg, .zip, .tar, .pkg) involved.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Redacted Support Diagnostic (Optional)
+      description: Paste output from Help -> Copy Redacted Support Diagnostic (contains no personal paths).
