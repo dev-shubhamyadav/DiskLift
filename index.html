@@ -6,7 +6,23 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="DiskLift is a native Apple Silicon archive and disk image utility for macOS. Reclaim disk space, inspect archives and verify your files.">
 <meta name="theme-color" content="#0b101a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://dev-shubhamyadav.github.io/DiskLift/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DiskLift">
+<meta property="og:url" content="https://dev-shubhamyadav.github.io/DiskLift/">
+<meta property="og:title" content="DiskLift 1.0 — Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta property="og:description" content="macOS 14+ • Apple Silicon • Zero Telemetry">
+<meta property="og:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DiskLift icon and title: Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DiskLift 1.0 — Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta name="twitter:description" content="macOS 14+ • Apple Silicon • Zero Telemetry">
+<meta name="twitter:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-preview.png">
+<meta name="twitter:image:alt" content="DiskLift icon and title: Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>DiskLift — Make room for what matters</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="styles.css">
@@ -17,16 +33,17 @@
 <header class="nav wrap">
 <a class="brand" href="#main"><img src="icon.png" width="36" height="36" alt="">DiskLift</a>
 <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#verify">Verification</a><a href="https://github.com/dev-shubhamyadav/DiskLift">GitHub</a></nav>
-<a class="nav-download" href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg">Download</a>
+<a class="nav-download" data-dmg-link href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg">Download</a>
 </header>
 <main id="main">
 <section class="hero wrap">
 <div class="hero-copy">
 <p class="eyebrow"><span class="dot"></span> NATIVE MACOS UTILITY</p>
-<div class="badge">v1.0.0 <span>•</span> Build 105 <span>•</span> macOS 14+ <span>•</span> Apple Silicon arm64</div>
+<div class="badge"><strong id="release-version">v1.0.0</strong> <span>•</span> <strong id="release-build">Build 105</strong> <span>•</span> macOS 14+ <span>•</span> Apple Silicon arm64</div>
+<p id="release-status" class="release-status" role="status" aria-live="polite">Published release v1.0.0 · version details remain available offline.</p>
 <h1>Make room for<br><span class="gradient">what matters.</span></h1>
 <p class="hero-text">Meet DiskLift. A native, privacy-first way to explore archives, install disk images, and reclaim storage with verification built in.</p>
-<div class="actions"><a class="primary button" href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download for Mac <small>2.8 MB</small></a><a class="secondary button" href="https://github.com/dev-shubhamyadav/DiskLift/releases">GitHub Releases</a></div>
+<div class="actions"><a class="primary button" data-dmg-link href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download for Mac <small id="release-size">2.8 MB</small></a><a class="secondary button" href="https://github.com/dev-shubhamyadav/DiskLift/releases">GitHub Releases</a></div>
 <div class="brew"><div class="code-heading"><span>INSTALL WITH HOMEBREW</span><button type="button" data-copy="brew-command" aria-label="Copy Homebrew command">Copy</button></div><code id="brew-command">brew tap dev-shubhamyadav/tap &amp;&amp; brew trust dev-shubhamyadav/tap &amp;&amp; brew install --cask dev-shubhamyadav/tap/disklift</code><p>Only trust the tap if you recognize and trust its maintainer.</p></div>
 </div>
 <div class="hero-art" aria-hidden="true">
@@ -51,8 +68,8 @@
 </section>
 <section id="verify" class="section wrap">
 <div class="verify">
-<div><p class="eyebrow">TRUST, THEN VERIFY</p><h2>Know what you're installing.</h2><p>Check the release asset before opening it. The expected SHA-256 digest for the Apple Silicon DMG is:</p><div class="hash"><code id="digest">eb3528e69b2a7d699292798e93d83061d5863e1c869c5afbf2e83ad639fe2995</code><button type="button" data-copy="digest" aria-label="Copy SHA-256 digest">Copy</button></div><p class="terminal-label">In Terminal, from your download folder:</p><div class="hash"><code id="verify-command">shasum -a 256 DiskLift-1.0.0-arm64.dmg</code><button type="button" data-copy="verify-command" aria-label="Copy verification command">Copy</button></div><div class="sidecars"><a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg.sha256">SHA-256 file</a><a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg.sig">Ed25519 signature</a><a href="https://github.com/dev-shubhamyadav/DiskLift/blob/main/SECURITY.md">Security details</a></div></div>
-<aside class="notice"><h3>First launch on macOS</h3><p>This release is ad-hoc signed, not Apple Developer ID signed or notarized. A valid checksum confirms the bytes match the published asset, not publisher identity by itself.</p><p>macOS may block the first launch. Only after independently verifying the official release and deciding to trust it, review Apple's per-app <b>Privacy &amp; Security → Open Anyway</b> option if available. Never override a malware or damaged-app warning. Do not disable Gatekeeper globally.</p><p>DiskLift's signed updates additionally require the pinned Ed25519 signature.</p></aside>
+<div><p class="eyebrow">TRUST, THEN VERIFY</p><h2>Know what you're installing.</h2><p>Check the release asset before opening it. The expected SHA-256 digest for the Apple Silicon DMG is:</p><div class="hash"><code id="digest">eb3528e69b2a7d699292798e93d83061d5863e1c869c5afbf2e83ad639fe2995</code><button type="button" data-copy="digest" aria-label="Copy SHA-256 digest">Copy</button></div><p class="terminal-label">In Terminal, from your download folder:</p><div class="hash"><code id="verify-command">shasum -a 256 DiskLift-1.0.0-arm64.dmg</code><button type="button" data-copy="verify-command" aria-label="Copy verification command">Copy</button></div><div class="sidecars"><a id="digest-link" href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg.sha256">SHA-256 file</a><a id="signature-link" href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.0.0/DiskLift-1.0.0-arm64.dmg.sig">Ed25519 signature</a><a href="https://github.com/dev-shubhamyadav/DiskLift/blob/main/SECURITY.md">Security details</a></div></div>
+<aside class="notice"><h3>First launch on macOS</h3><p>The published v1.0.0 release is ad-hoc signed, not Apple Developer ID signed or notarized. Check the release notes for later versions. A valid checksum confirms the bytes match the published asset, not publisher identity by itself.</p><p>macOS may block the first launch. Only after independently verifying the official release and deciding to trust it, review Apple's per-app <b>Privacy &amp; Security → Open Anyway</b> option if available. Never override a malware or damaged-app warning. Do not disable Gatekeeper globally.</p><p>DiskLift's signed updates additionally require the pinned Ed25519 signature.</p></aside>
 </div>
 </section>
 </main>
