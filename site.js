@@ -25,7 +25,8 @@ for (const button of document.querySelectorAll("[data-copy]")) {
 // release is incomplete. A transition happens only after validating every value.
 const releaseEndpoint = "https://api.github.com/repos/dev-shubhamyadav/DiskLift/releases/latest";
 const releaseBase = "https://github.com/dev-shubhamyadav/DiskLift/releases/";
-const fallbackVersion = "v1.0.0";
+const fallbackVersion = "v1.1.0";
+const fallbackDigest = "84d172fb2b767248c20ff67241ced8bcd6c9b1de05b53c8ce8a117b7156142c1";
 function stableVersion(tag) {
   if (typeof tag !== "string") return null;
   const match = /^v(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})$/.exec(tag);
@@ -101,7 +102,7 @@ async function refreshRelease() {
       signal: controller.signal, headers: { Accept: "application/vnd.github+json" }
     });
     if (response.status === 403 || response.status === 429) {
-      label.textContent = "GitHub rate-limited the check · published v1.0.0 links retained.";
+      label.textContent = `GitHub rate-limited the check · published ${fallbackVersion} links retained.`;
       return;
     }
     if (!response.ok || response.url !== releaseEndpoint) throw new Error("Release metadata unavailable");
@@ -110,13 +111,13 @@ async function refreshRelease() {
     if (next && applyRelease(next)) return;
     const current = readReleaseRecord(data);
     label.textContent = current && current.tag === fallbackVersion &&
-      current.digest === "eb3528e69b2a7d699292798e93d83061d5863e1c869c5afbf2e83ad639fe2995"
-      ? "Up to date · published v1.0.0 links retained."
-      : "No complete newer stable release · published v1.0.0 links retained.";
+      current.digest === fallbackDigest
+      ? `Up to date · published ${fallbackVersion} links retained.`
+      : `No complete newer stable release · published ${fallbackVersion} links retained.`;
   } catch (error) {
     label.textContent = error && error.name === "AbortError"
-      ? "GitHub check timed out · published v1.0.0 links retained."
-      : "Offline or GitHub unavailable · published v1.0.0 links retained.";
+      ? `GitHub check timed out · published ${fallbackVersion} links retained.`
+      : `Offline or GitHub unavailable · published ${fallbackVersion} links retained.`;
   } finally {
     window.clearTimeout(deadline);
   }
