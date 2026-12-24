@@ -13,6 +13,14 @@ DiskLift is a native macOS utility that helps you inspect, extract and verify ar
 | Verification | SHA-256 checks, startup integrity consistency checks and pinned signed update verification |
 | Privacy | Local processing, no analytics or tracking, optional GitHub release checks only after your choice |
 
+## Install via Homebrew (1-Line)
+
+```zsh
+brew tap dev-shubhamyadav/tap && brew trust dev-shubhamyadav/tap && brew install --cask dev-shubhamyadav/tap/disklift
+```
+
+*(Installs `/Applications/DiskLift.app` and links the `disklift` CLI command automatically. Upgrade anytime with `brew upgrade --cask disklift`.)*
+
 ## Download and verify
 
 Use the exact assets from the official [GitHub repository](https://github.com/dev-shubhamyadav/DiskLift): `DiskLift-1.0.0-arm64.dmg`, `.dmg.sha256`, and `.dmg.sig`. Optional: `DiskLift-1.0.0-source.zip`. Keep those exact filenames.
