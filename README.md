@@ -58,6 +58,6 @@ Native package gate: 33/33 groups, 84/84 live GUI checks and all 24 layout check
 
 **Shubham Yadav** ([@dev-shubhamyadav](https://github.com/dev-shubhamyadav)) · [disklift.app@gmail.com](mailto:disklift.app@gmail.com?subject=DiskLift%201.0.0%20Feedback)
 
-[Repository and documentation](https://github.com/dev-shubhamyadav/DiskLift) · [Report issues and feature requests](https://github.com/dev-shubhamyadav/DiskLift/issues) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Release notes](RELEASE-NOTES-1.0.0.md)
+[Repository and documentation](https://github.com/dev-shubhamyadav/DiskLift) · [Report issues and feature requests](https://github.com/dev-shubhamyadav/DiskLift/issues) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Release notes](RELEASE-NOTES-1.0.0.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/dev-shubhamyadav/DiskLift/discussions)
 
 Copyright © 2026 Shubham Yadav. All rights reserved.
