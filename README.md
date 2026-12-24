@@ -1,9 +1,9 @@
 # DiskLift 1.0.0
 
-![macOS 14+](https://shields.io)
-![Apple Silicon](https://shields.io)
-![Release](https://shields.io)
-![Zero Telemetry](https://shields.io)
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-0A84FF?style=flat-square&logo=apple&logoColor=white)
+![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-30D158?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v1.0.0-blue?style=flat-square)
+![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-success?style=flat-square)
 
 **Official Website:** [https://dev-shubhamyadav.github.io/DiskLift/](https://dev-shubhamyadav.github.io/DiskLift/) · **Releases:** [https://github.com/dev-shubhamyadav/DiskLift/releases](https://github.com/dev-shubhamyadav/DiskLift/releases)
 
