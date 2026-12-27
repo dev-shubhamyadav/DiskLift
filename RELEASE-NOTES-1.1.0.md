@@ -68,3 +68,7 @@ The production Windows offline public-key SHA-256 fingerprint (raw 32-byte Ed255
 - Native Windows release validation passed **219/219 counted acceptance checks per architecture (205 previous plus 14 offline signed-manifest checks)**, **8/8 CTest groups twice per architecture**, and real WinUI geometry and 24 native screenshot captures. The exact packaged x64 and ARM64 CLIs separately verified production-signed manifests, independently hashed portable ZIPs, and rejected modified signatures and same-length tampered ZIP bytes. Both installer/portable payloads tested on matching native Windows runners. Closed-source native implementation remains privately maintained.
 
 Developer: Shubham Yadav (@dev-shubhamyadav) · disklift.app@gmail.com
+
+### WinGet status — pending Microsoft review
+
+The `DiskLift.DiskLift` 1.1.0 package has been [submitted to Microsoft WinGet](https://github.com/microsoft/winget-pkgs/pull/518472) for x64 and ARM64. It is **not yet available through WinGet**. Once the submission is approved, merged and indexed in the catalog, the planned command is `winget install disklift` (or `winget install --id DiskLift.DiskLift --exact`). Until then, use the official Windows installer links above and verify the SHA-256.

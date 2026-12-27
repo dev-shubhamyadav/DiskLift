@@ -78,6 +78,10 @@ Windows is a separate self-contained native build for **Windows 11 x64 (Intel/AM
 
 [All Windows SHA-256 checksums](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/SHA256SUMS-windows.txt) · [Signed JSON manifest](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/windows-update-manifest.json) · [Detached Ed25519 signature](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/windows-update-manifest.json.sig) · [x64 updater envelope](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-Windows-x64.manifest) · [ARM64 updater envelope](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-Windows-arm64.manifest)
 
+### WinGet status — pending Microsoft review
+
+The `DiskLift.DiskLift` 1.1.0 package has been [submitted to Microsoft WinGet](https://github.com/microsoft/winget-pkgs/pull/518472) for x64 and ARM64. It is **not yet available through WinGet**. Once the submission is approved, merged and indexed in the catalog, the planned command is `winget install disklift` (or `winget install --id DiskLift.DiskLift --exact`). Until then, use the official Windows installer links above and verify the SHA-256.
+
 ### Exact Windows package checksums
 
 | Package | SHA-256 |
