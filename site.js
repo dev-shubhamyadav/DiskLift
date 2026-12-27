@@ -73,7 +73,7 @@ function releaseMetadata(data) {
 function applyRelease(release) {
   const links = [...document.querySelectorAll("[data-dmg-link]")];
   const fields = {};
-  for (const id of ["release-version", "release-build", "release-size", "digest", "verify-command", "digest-link", "signature-link", "release-status"]) {
+  for (const id of ["release-version", "release-build", "release-platform", "release-size", "digest", "verify-command", "digest-link", "signature-link", "release-status"]) {
     fields[id] = document.getElementById(id);
     if (!fields[id]) return false;
   }
@@ -81,14 +81,15 @@ function applyRelease(release) {
   // All destinations are reconstructed from the fixed official repository base
   // and verified stable tag, not taken directly from untrusted API URL strings.
   for (const link of links) link.href = release.dmgURL;
-  fields["release-version"].textContent = release.tag;
+  fields["release-version"].textContent = "macOS " + release.tag;
   fields["release-build"].textContent = "Latest release";
+  fields["release-platform"].textContent = "Windows v1.1.0 preview • x64 / ARM64";
   fields["release-size"].textContent = release.size < 1000000 ? Math.ceil(release.size / 1000) + " KB" : (release.size / 1000000).toFixed(1) + " MB";
   fields.digest.textContent = release.digest;
   fields["verify-command"].textContent = "shasum -a 256 " + release.filename;
   fields["digest-link"].href = release.checksumURL;
   fields["signature-link"].href = release.signatureURL;
-  fields["release-status"].textContent = "Latest published release " + release.tag + " · verify the hash before opening.";
+  fields["release-status"].textContent = "Latest published macOS release " + release.tag + " · verify the hash before opening.";
   return true;
 }
 async function refreshRelease() {
@@ -126,5 +127,5 @@ refreshRelease();
 
 if (/^Win/i.test(navigator.userAgentData?.platform || navigator.platform || "") || /Windows NT/i.test(navigator.userAgent)) {
   const win = document.getElementById("win-cta"), mac = document.getElementById("mac-cta");
-  if (win && mac) { mac.before(win); win.className = "primary button"; win.textContent = "Download for Windows (x64)"; mac.className = "secondary button"; }
+  if (win && mac) { mac.before(win); win.className = "primary button"; win.textContent = "Download for Windows (x64 Installer)"; mac.className = "secondary button"; }
 }
