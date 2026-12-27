@@ -1,8 +1,17 @@
 # DiskLift 1.1.0
 
+[![Release v1.1.0 Build 110](assets/badge-version.svg)](https://github.com/dev-shubhamyadav/DiskLift/releases/tag/v1.1.0)
+[![macOS Apple Silicon](assets/badge-macos.svg)](#macos--existing-apple-silicon-release)
+[![Windows x64 and ARM64 preview](assets/badge-windows.svg)](#windows-v110--native-public-preview-build-110)
+[![SHA-256 and Ed25519 integrity](assets/badge-integrity.svg)](#exact-windows-package-checksums)
+
 **Cross-platform** · Apple Silicon macOS 14+ and native Windows 11 x64/ARM64 (public preview) · Build 110
 
 [Official website](https://dev-shubhamyadav.github.io/DiskLift/) · [All release downloads](https://github.com/dev-shubhamyadav/DiskLift/releases/tag/v1.1.0) · [Windows downloads and verification](#windows-v110--native-public-preview-build-110)
+
+**Quick downloads:** [macOS Apple Silicon DMG](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-arm64.dmg) · [Windows x64 installer](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-x64-setup.exe) · [Windows ARM64 installer](https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-arm64-setup.exe) · [Portable ZIPs and checksum verification](#windows-downloads)
+
+Windows packages are an **unsigned public preview**; the separate Ed25519 release signatures and SHA-256 checksums authenticate release bytes, not Authenticode publisher identity. Verify before opening; do not bypass OS security warnings.
 
 | macOS — official app mark (Apple Silicon) | Windows — real native WinUI dark dashboard |
 | --- | --- |
