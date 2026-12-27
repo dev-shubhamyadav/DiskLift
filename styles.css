@@ -2,3 +2,5 @@
 
 /* Preserve badge and status geometry across asynchronous release checks. */
 .badge strong{font-weight:600;color:inherit;min-width:6ch}.badge #release-build{min-width:12ch}.release-status{font-size:.80rem;color:var(--muted);line-height:1.4;min-height:2.8em;margin:7px 0 0;max-width:530px}.release-status + h1{margin-top:14px}
+
+.alt-links{color:var(--muted);font-size:.9rem;line-height:1.8}.alt-links a,.faq a{color:#91ddff;text-decoration:underline;text-underline-offset:3px}.shots,.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.shots figure{margin:0}.shots img{display:block;height:auto;width:100%;border:1px solid #364858;border-radius:12px}.shots figcaption{color:var(--muted);margin-top:8px}.results p,.faq details{padding:20px;border:1px solid #314257;border-radius:12px;background:#101b2a}.faq details{margin:12px 0}.faq summary{font-weight:650;cursor:pointer}.faq code{overflow-wrap:anywhere}.results p{line-height:1.65}.results b{color:#a7e9fc}@media(max-width:700px){.shots,.results{grid-template-columns:1fr}.results{gap:0}}

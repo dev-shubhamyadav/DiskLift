@@ -123,3 +123,8 @@ async function refreshRelease() {
   }
 }
 refreshRelease();
+
+if (/^Win/i.test(navigator.userAgentData?.platform || navigator.platform || "") || /Windows NT/i.test(navigator.userAgent)) {
+  const win = document.getElementById("win-cta"), mac = document.getElementById("mac-cta");
+  if (win && mac) { mac.before(win); win.className = "primary button"; win.textContent = "Download for Windows (x64)"; mac.className = "secondary button"; }
+}

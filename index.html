@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="DiskLift is a native Apple Silicon archive and disk image utility for macOS. Reclaim disk space, inspect archives and verify your files.">
+<meta name="description" content="Inspect and extract archives on macOS and Windows. Keep the original by default, or reclaim space during supported transfers.">
 <meta name="theme-color" content="#0b101a">
 <link rel="canonical" href="https://dev-shubhamyadav.github.io/DiskLift/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DiskLift">
 <meta property="og:url" content="https://dev-shubhamyadav.github.io/DiskLift/">
-<meta property="og:title" content="DiskLift 1.0 — Inspect, Verify &amp; Reclaim Mac Storage Safely">
-<meta property="og:description" content="macOS 14+ • Apple Silicon • Zero Telemetry">
-<meta property="og:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-preview.png">
+<meta property="og:title" content="DiskLift 1.1.0 | Archive tools for macOS and Windows">
+<meta property="og:description" content="Apple Silicon · Windows x64 and ARM64 · Zero telemetry">
+<meta property="og:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-cross-platform.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DiskLift icon and title: Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta property="og:image:alt" content="DiskLift 1.1.0 for macOS and Windows">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DiskLift 1.0 — Inspect, Verify &amp; Reclaim Mac Storage Safely">
-<meta name="twitter:description" content="macOS 14+ • Apple Silicon • Zero Telemetry">
-<meta name="twitter:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-preview.png">
-<meta name="twitter:image:alt" content="DiskLift icon and title: Inspect, Verify &amp; Reclaim Mac Storage Safely">
+<meta name="twitter:title" content="DiskLift 1.1.0 | Archive tools for macOS and Windows">
+<meta name="twitter:description" content="Apple Silicon · Windows x64 and ARM64 · Zero telemetry">
+<meta name="twitter:image" content="https://dev-shubhamyadav.github.io/DiskLift/social-cross-platform.png">
+<meta name="twitter:image:alt" content="DiskLift 1.1.0 for macOS and Windows">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>DiskLift — Make room for what matters</title>
+<title>DiskLift 1.1.0 | Archive tools for macOS and Windows</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="styles.css">
 <script defer src="site.js"></script>
@@ -33,17 +33,19 @@
 <header class="nav wrap">
 <a class="brand" href="#main"><img src="icon.png" width="36" height="36" alt="">DiskLift</a>
 <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#verify">Verification</a><a href="https://github.com/dev-shubhamyadav/DiskLift">GitHub</a></nav>
-<a class="nav-download" data-dmg-link href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-arm64.dmg">Download</a>
+<a class="nav-download" href="#downloads">Download</a>
 </header>
 <main id="main">
 <section class="hero wrap">
 <div class="hero-copy">
-<p class="eyebrow"><span class="dot"></span> NATIVE MACOS UTILITY</p>
-<div class="badge"><strong id="release-version">v1.1.0</strong> <span>•</span> <strong id="release-build">Build 110</strong> <span>•</span> macOS 14+ <span>•</span> Apple Silicon arm64</div>
-<p id="release-status" class="release-status" role="status" aria-live="polite">Published release v1.1.0 · version details remain available offline.</p>
+<p class="eyebrow"><span class="dot"></span> NATIVE ARCHIVE TOOLS</p>
+<div class="badge"><strong id="release-version">v1.1.0</strong> <span>•</span> <strong id="release-build">Build 110</strong> <span>•</span> macOS 14+ • Apple Silicon</div>
+<p id="release-status" class="release-status" role="status" aria-live="polite">Apple Silicon release v1.1.0 · version details remain available offline.</p>
 <h1>Make room for<br><span class="gradient">what matters.</span></h1>
 <p class="hero-text">Meet DiskLift. A native, privacy-first way to explore archives, install disk images, and reclaim storage with verification built in.</p>
-<div class="actions"><a class="primary button" data-dmg-link href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-arm64.dmg"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download for Mac <small id="release-size">2.9 MB</small></a><a class="secondary button" href="https://github.com/dev-shubhamyadav/DiskLift/releases">GitHub Releases</a></div>
+<div class="actions" id="downloads"><a id="mac-cta" class="primary button" data-dmg-link href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-arm64.dmg">Download for macOS <small id="release-size">2.9 MB</small></a><a id="win-cta" class="secondary button" href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-x64-setup.exe">Windows x64 installer</a></div>
+<p class="alt-links"><b>Windows 1.1.0 preview</b> · <a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-arm64-setup.exe">ARM64 installer</a> · Portable ZIP: <a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-x64-portable.zip">x64</a> / <a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/DiskLift-1.1.0-win-arm64-portable.zip">ARM64</a> · <a href="https://github.com/dev-shubhamyadav/DiskLift/releases/tag/v1.1.0">Release notes</a></p>
+<p class="alt-links">Windows builds are not Authenticode-signed. <a href="#windows-verify">Verify your download.</a></p>
 <div class="brew"><div class="code-heading"><span>INSTALL WITH HOMEBREW</span><button type="button" data-copy="brew-command" aria-label="Copy Homebrew command">Copy</button></div><code id="brew-command">brew tap dev-shubhamyadav/tap &amp;&amp; brew trust dev-shubhamyadav/tap &amp;&amp; brew install --cask dev-shubhamyadav/tap/disklift</code><p>Only trust the tap if you recognize and trust its maintainer.</p></div>
 </div>
 <div class="hero-art" aria-hidden="true">
@@ -51,12 +53,13 @@
 <div class="icon-halo"><img src="icon.png" alt="" width="260" height="260"></div>
 <div class="art-card card-top"><span class="art-symbol">✓</span><div><strong>Verify first</strong><small>Integrity before cleanup</small></div></div>
 <div class="art-card card-bottom"><span class="art-symbol cyan">↗</span><div><strong>Reclaim space</strong><small>Supported images &amp; archives</small></div></div>
-<div class="art-caption">BUILT FOR YOUR MAC</div>
+<div class="art-caption">APPLE SILICON · WINDOWS X64 &amp; ARM64</div>
 </div>
 </section>
 <div class="trustbar wrap" aria-label="Product principles"><span><b>arm64</b> Apple Silicon</span><span><b>SHA-256</b> Checked downloads</span><span><b>Ed25519</b> Signed updates</span><span><b>0</b> Analytics trackers</span></div>
+<section class="section wrap showcase"><div class="section-head"><p class="eyebrow">INSIDE THE WINDOWS APP</p><h2>Review first. Reclaim by choice.</h2><p>Keep the original by default. For eligible archives on NTFS, Reclaim Mode can free source clusters as verified data lands. Durable checkpoints let you resume after an interrupted transfer.</p></div><div class="shots"><figure><a href="windows-dark.png"><img loading="lazy" src="windows-dark.png" width="1440" height="900" alt="DiskLift Windows review shelf, empty queue and operation controls in dark theme"></a><figcaption>Windows · Dark appearance</figcaption></figure><figure><a href="windows-light.png"><img loading="lazy" src="windows-light.png" width="1440" height="900" alt="DiskLift Windows review shelf, empty queue and operation controls in light theme"></a><figcaption>Windows · Light appearance</figcaption></figure></div><div class="results"><p><b>79.53%</b> of source allocation freed before publication in a stored ZIP64 test over 4 GiB. The USTAR fixture freed 80.82%. A separate ISO9660 extent test freed 58,230,784 bytes beyond the 4 GiB offset.</p><p><b>219/219 checks</b> passed on each native Windows x64 and ARM64 runner. In a separate 64 MiB source-retaining benchmark, the CLI peaked at 11.73–14.17 MiB. These are test results, not guarantees.</p></div></section>
 <section id="features" class="section wrap">
-<div class="section-head"><p class="eyebrow">THE TOOLKIT</p><h2>Power without the clutter.</h2><p>Purpose-built tools for the archive and app workflows that fill up your Mac.</p></div>
+<div class="section-head"><p class="eyebrow">THE MAC TOOLKIT</p><h2>Power without the clutter.</h2><p>On macOS: inspect before installing, verify before reclaiming.</p></div>
 <div class="grid">
 <article class="feature"><span class="feature-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15h18M7 17.5h.01M12 8v4m-2-2 2 2 2-2"/></svg></span><h3>Incremental DMG Space Reclaim</h3><p>For supported disk images, reclaim source space in verified batches with recovery checkpoints and explicit consent.</p></article>
 <article class="feature"><span class="feature-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM3 4h18v3H3zM10 11h4m-4 4h4"/></svg></span><h3>ZIP/TAR &amp; flat .pkg X-Ray</h3><p>Inspect archive contents and flat installer packages before extracting. Preview safely without executing installer scripts.</p></article>
@@ -72,7 +75,10 @@
 <aside class="notice"><h3>First launch on macOS</h3><p>The published v1.1.0 release is ad-hoc signed, not Apple Developer ID signed or notarized. Check the release notes for later versions. A valid checksum confirms the bytes match the published asset, not publisher identity by itself.</p><p>macOS may block the first launch. Only after independently verifying the official release and deciding to trust it, review Apple's per-app <b>Privacy &amp; Security → Open Anyway</b> option if available. Never override a malware or damaged-app warning. Do not disable Gatekeeper globally.</p><p>DiskLift's signed updates additionally require the pinned Ed25519 signature.</p></aside>
 </div>
 </section>
-</main>
+<section class="section wrap faq" id="windows-verify"><p class="eyebrow">VERIFICATION &amp; CHANGELOG</p><h2>Before you install.</h2>
+<details open><summary>How do I check a Windows download?</summary><p>In your download folder, run this command for the x64 installer (substitute the exact filename for another package):</p><code>certutil -hashfile DiskLift-1.1.0-win-x64-setup.exe SHA256</code><p>Compare all 64 digits with <a href="https://github.com/dev-shubhamyadav/DiskLift/releases/download/v1.1.0/SHA256SUMS-windows.txt">the official Windows checksums</a>. Stop if they differ. DiskLift’s updater authenticates its manifest with a pinned Ed25519 key and checks the package hash; that does not give the installer an Authenticode publisher. These self-contained preview builds are unsigned. Don’t bypass SmartScreen or organizational policy.</p></details>
+<details><summary>Which formats support in-place reclaim?</summary><p>Windows: stored ZIP/ZIP64, uncompressed USTAR and strictly mapped ISO9660 extents. Compressed DEFLATE and UDF bridges are not supported for consuming their source. Native physical-reclamation tests ran on NTFS, not ReFS; crash/restart tests are not hardware power-loss tests. Keep the original if you need the archive.</p></details>
+<details><summary>What changed in 1.1.0?</summary><p>macOS Build 110 introduced sequential jobs, custom destinations and Finder-tag preservation. Windows adds a native WinUI review queue, drive and capacity checks, checkpoint resume and authenticated update manifests for x64 and ARM64. No telemetry on either platform.</p></details></section></main>
 <footer class="wrap footer"><div class="footer-top"><a class="brand" href="#main"><img src="icon.png" width="36" height="36" alt="">DiskLift</a><div class="footer-links"><a href="mailto:disklift.app@gmail.com">disklift.app@gmail.com</a><a href="https://github.com/dev-shubhamyadav/DiskLift/blob/main/SECURITY.md">SECURITY.md</a><a href="https://github.com/dev-shubhamyadav/DiskLift/blob/main/PRIVACY.md">PRIVACY.md</a><a href="https://github.com/dev-shubhamyadav/DiskLift/issues">Support</a></div></div><p>Copyright © 2026 Shubham Yadav (@dev-shubhamyadav). All rights reserved.</p></footer>
 <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
 </body>
