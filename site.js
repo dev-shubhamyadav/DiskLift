@@ -83,7 +83,7 @@ function applyRelease(release) {
   for (const link of links) link.href = release.dmgURL;
   fields["release-version"].textContent = "macOS " + release.tag;
   fields["release-build"].textContent = "Latest release";
-  fields["release-platform"].textContent = "Windows v1.1.0 preview • x64 / ARM64";
+  fields["release-platform"].textContent = "Windows v1.2.0 preview • x64 / ARM64";
   fields["release-size"].textContent = release.size < 1000000 ? Math.ceil(release.size / 1000) + " KB" : (release.size / 1000000).toFixed(1) + " MB";
   fields.digest.textContent = release.digest;
   fields["verify-command"].textContent = "shasum -a 256 " + release.filename;
@@ -103,7 +103,7 @@ async function refreshRelease() {
       signal: controller.signal, headers: { Accept: "application/vnd.github+json" }
     });
     if (response.status === 403 || response.status === 429) {
-      label.textContent = `GitHub rate-limited the check · published ${fallbackVersion} links retained.`;
+      label.textContent = `GitHub rate-limited the check · published macOS ${fallbackVersion} and Windows v1.2.0 links retained.`;
       return;
     }
     if (!response.ok || response.url !== releaseEndpoint) throw new Error("Release metadata unavailable");
@@ -113,12 +113,12 @@ async function refreshRelease() {
     const current = readReleaseRecord(data);
     label.textContent = current && current.tag === fallbackVersion &&
       current.digest === fallbackDigest
-      ? `Up to date · published ${fallbackVersion} links retained.`
-      : `No complete newer stable release · published ${fallbackVersion} links retained.`;
+      ? `Up to date · published macOS ${fallbackVersion} and Windows v1.2.0 links retained.`
+      : `No complete newer stable release · published macOS ${fallbackVersion} and Windows v1.2.0 links retained.`;
   } catch (error) {
     label.textContent = error && error.name === "AbortError"
-      ? `GitHub check timed out · published ${fallbackVersion} links retained.`
-      : `Offline or GitHub unavailable · published ${fallbackVersion} links retained.`;
+      ? `GitHub check timed out · published macOS ${fallbackVersion} and Windows v1.2.0 links retained.`
+      : `Offline or GitHub unavailable · published macOS ${fallbackVersion} and Windows v1.2.0 links retained.`;
   } finally {
     window.clearTimeout(deadline);
   }
